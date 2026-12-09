@@ -1,0 +1,20 @@
+# Binário e build local
+/tikgo
+*.exe
+*.test
+*.out
+
+# Downloaded files
+*.part
+*.mp4
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Dependências e IDE
+/vendor/
+.idea/
+.vscode/
+.DS_Store
