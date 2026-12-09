@@ -1,4 +1,4 @@
-# Binário e build local
+# Binary and local build
 /tikgo
 *.exe
 *.test
@@ -13,7 +13,11 @@
 *.png
 *.webp
 
-# Dependências e IDE
+# Except the assets committed with the examples
+!examples/assets/*.mp4
+!examples/assets/*.jpg
+
+# Dependencies and IDE
 /vendor/
 .idea/
 .vscode/
